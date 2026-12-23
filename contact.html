@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Proactive 24</title>
+  <meta name="description" content="Contact Proactive 24 about coordinated freight and supply-chain support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="_images/logistic.css">
+  <style>
+    .subpage-header { position: relative; background: #17241e; }
+    .subpage-header .site-header { position: relative; color: #fafbf8; }
+    .subpage-header .brand { color: #fafbf8; }
+    .contact-hero { display: grid; grid-template-columns: 1fr 1fr; min-height: 720px; background: #17241e; color: #fafbf8; }
+    .contact-intro { display: flex; flex-direction: column; justify-content: center; padding: 90px clamp(32px, 7vw, 110px); }
+    .contact-intro h1 { margin: 18px 0 25px; font-size: clamp(58px, 8vw, 105px); line-height: .86; letter-spacing: -.055em; }
+    .contact-intro h1 em { color: #d4df68; font-family: Georgia, serif; font-weight: 400; }
+    .contact-intro p { max-width: 520px; color: rgba(250,251,248,.75); font-size: 17px; line-height: 1.7; }
+    .company-contact { display: grid; gap: 14px; margin-top: 34px; }
+    .company-contact a { color: #fafbf8; text-decoration: none; }
+    .company-contact a:hover { color: #d4df68; }
+    .company-contact span { display: block; margin-bottom: 3px; color: #d4df68; font-size: 10px; font-weight: 700; letter-spacing: .16em; }
+    .company-contact address { font-style: normal; line-height: 1.5; }
+    .contact-form-wrap { display: flex; align-items: center; background: #fafbf8; color: #17241e; padding: 70px clamp(32px, 6vw, 90px); }
+    .contact-form { width: 100%; }
+    .contact-form h2 { margin: 0 0 32px; font-size: 34px; }
+    .field { display: grid; gap: 8px; margin-bottom: 20px; }
+    .field label { font-size: 12px; font-weight: 700; letter-spacing: .08em; }
+    .field input, .field textarea { width: 100%; box-sizing: border-box; border: 0; border-bottom: 1px solid rgba(23,36,30,.35); border-radius: 0; background: transparent; padding: 12px 2px; color: #17241e; font: inherit; }
+    .field textarea { min-height: 100px; resize: vertical; }
+    .contact-form button { border: 0; padding: 15px 22px; background: #1c6547; color: #fafbf8; font: 700 13px "Manrope", sans-serif; cursor: pointer; }
+    .form-note { margin: 14px 0 0; color: #65726b; font-size: 12px; line-height: 1.5; }
+    @media (max-width: 860px) {
+      .subpage-header .primary-nav { background: #17241e; }
+      .contact-hero { grid-template-columns: 1fr; }
+      .contact-intro { padding-block: 70px; }
+      .contact-form-wrap { padding-block: 55px; }
+    }
+  </style>
+  <script src="myscript.js" defer></script>
+</head>
+<body>
+  <div class="subpage-header">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Proactive 24 home"><span class="brand-mark">P<span>24</span></span><span>PROACTIVE <b>24</b></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span><span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="services.html">Services</a>
+        <a href="index.html#approach">Our approach</a>
+        <a href="contact.html" class="nav-cta">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+  </div>
+  <main class="contact-hero">
+    <section class="contact-intro">
+      <div class="section-kicker">READY WHEN YOU ARE</div>
+      <h1>Let’s make your next move <em>clearer.</em></h1>
+      <p>Tell us what you’re moving and what a smoother supply chain would look like for your team.</p>
+      <div class="company-contact" aria-label="Company contact details">
+        <a href="mailto:info@proactive24.com"><span>EMAIL</span>info@proactive24.com</a>
+        <a href="tel:+27822563628"><span>PHONE</span>082 256 3628</a>
+        <address><span>LOCATION</span>123 Alice Street, Samrand, Joburg, Gauteng, 012, RSA</address>
+      </div>
+    </section>
+    <section class="contact-form-wrap" aria-labelledby="contact-form-title">
+      <form class="contact-form" action="#" method="post">
+        <h2 id="contact-form-title">Start a conversation</h2>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="field">
+          <label for="company">Company</label>
+          <input id="company" name="company" type="text">
+        </div>
+        <div class="field">
+          <label for="message">How can we help?</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit">Send enquiry ↗</button>
+        <p class="form-note">Form delivery is not connected yet. Add a form endpoint or email service before publishing.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">PROACTIVE <b>24</b></a>
+    <p>Logistics that works as hard as you do.</p>
+    <a href="index.html" class="back-top">Back to home ↑</a>
+  </footer>
+</body>
+</html>

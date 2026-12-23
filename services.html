@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services — Proactive 24</title>
+  <meta name="description" content="Explore coordinated freight, shipment visibility and supply-chain support from Proactive 24.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="_images/logistic.css">
+  <style>
+    .subpage-header { position: relative; background: #17241e; color: #fafbf8; }
+    .subpage-header .site-header { position: relative; }
+    .subpage-header .brand { color: #fafbf8; }
+    .page-hero { padding: 90px clamp(22px, 5vw, 72px) 100px; background: #17241e; color: #fafbf8; }
+    .page-hero-inner { max-width: 1200px; margin-inline: auto; }
+    .page-hero h1 { max-width: 850px; margin: 18px 0 24px; font-size: clamp(58px, 9vw, 110px); line-height: .86; letter-spacing: -.055em; }
+    .page-hero h1 em { color: #d4df68; font-family: Georgia, serif; font-weight: 400; }
+    .page-hero p { max-width: 620px; color: rgba(250,251,248,.78); font-size: 18px; line-height: 1.7; }
+    .service-page-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; padding-block: 90px; }
+    .service-page-card { padding: 36px; border: 1px solid var(--line); background: #fafbf8; }
+    .service-page-card span { color: #d6523a; font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+    .service-page-card h2 { margin: 28px 0 18px; font-size: 36px; line-height: 1; }
+    .service-page-card p { color: #65726b; line-height: 1.7; }
+    .service-page-card ul { margin: 24px 0 0; padding-left: 18px; line-height: 1.9; }
+    .subpage-cta { margin-bottom: 90px; padding: 70px; background: #d4df68; text-align: center; }
+    .subpage-cta h2 { margin: 0 0 20px; font-size: clamp(42px, 6vw, 72px); letter-spacing: -.05em; }
+    .subpage-cta a { display: inline-flex; padding: 15px 22px; background: #17241e; color: #fafbf8; text-decoration: none; }
+    @media (max-width: 760px) {
+      .subpage-header .primary-nav { background: #17241e; }
+      .page-hero { padding-block: 70px; }
+      .service-page-grid { grid-template-columns: 1fr; padding-block: 50px; }
+      .subpage-cta { margin-bottom: 50px; padding: 45px 24px; }
+    }
+  </style>
+  <script src="myscript.js" defer></script>
+</head>
+<body>
+  <div class="subpage-header">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Proactive 24 home"><span class="brand-mark">P<span>24</span></span><span>PROACTIVE <b>24</b></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="menu-toggle-label">Menu</span><span class="menu-toggle-icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="services.html">Services</a>
+        <a href="index.html#approach">Our approach</a>
+        <a href="contact.html" class="nav-cta">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+  </div>
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div class="section-kicker">WHAT WE BRING TO THE TABLE</div>
+        <h1>Logistics, made <em>clear.</em></h1>
+        <p>Flexible support across the journey, with one coordinated team keeping the details connected from origin to destination.</p>
+      </div>
+    </section>
+    <section class="service-page-grid section-wrap" aria-label="Our services">
+      <article class="service-page-card">
+        <span>01 / PLAN</span>
+        <h2>Coordinated freight</h2>
+        <p>Bring transport partners and milestones into one coordinated journey.</p>
+        <ul>
+          <li>Freight planning</li>
+          <li>Carrier coordination</li>
+          <li>Milestone management</li>
+        </ul>
+      </article>
+      <article class="service-page-card">
+        <span>02 / TRACK</span>
+        <h2>Shipment visibility</h2>
+        <p>Stay informed with timely progress updates and practical communication.</p>
+        <ul>
+          <li>Shipment tracking</li>
+          <li>Progress updates</li>
+          <li>Exception follow-through</li>
+        </ul>
+      </article>
+      <article class="service-page-card">
+        <span>03 / IMPROVE</span>
+        <h2>Supply-chain support</h2>
+        <p>Make complex operations easier to manage with joined-up information and ownership.</p>
+        <ul>
+          <li>Inbound logistics</li>
+          <li>Outbound logistics</li>
+          <li>Responsive point of contact</li>
+        </ul>
+      </article>
+    </section>
+    <section class="subpage-cta section-wrap">
+      <h2>Need a clearer way to move?</h2>
+      <a href="contact.html">Talk to our team ↗</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="footer-brand" href="index.html">PROACTIVE <b>24</b></a>
+    <p>Logistics that works as hard as you do.</p>
+    <a href="index.html" class="back-top">Back to home ↑</a>
+  </footer>
+</body>
+</html>
